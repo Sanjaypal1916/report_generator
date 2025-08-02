@@ -1,0 +1,6 @@
+langchain_groq 
+langchain
+dotenv 
+streamlit
+os
+langchain_core
